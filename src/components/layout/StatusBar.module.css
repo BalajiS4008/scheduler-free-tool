@@ -1,0 +1,271 @@
+.statusBar {
+  display: flex;
+  align-items: center;
+  height: var(--sf-statusbar-height);
+  background: var(--sf-statusbar-bg);
+  border-top: 1px solid var(--sf-statusbar-border);
+  padding: 0 12px;
+  font-size: 12px;
+  color: var(--sf-statusbar-text);
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.divider {
+  width: 1px;
+  height: 16px;
+  background: var(--sf-statusbar-border);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.indicators {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.indicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.conflictBadge {
+  color: var(--status-success);
+}
+
+.conflictBadgeWarning {
+  color: var(--warning-conflict);
+  font-weight: 600;
+}
+
+.syncBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--status-success);
+}
+
+.syncDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--status-success);
+}
+
+.notificationWrapper {
+  position: relative;
+}
+
+.bellButton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--sf-statusbar-text);
+  border-radius: var(--sf-border-radius);
+}
+
+.bellButton:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.bellBadge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border-radius: 7px;
+  background: var(--warning-conflict);
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.notificationDropdown {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  width: 320px;
+  max-height: 400px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+  margin-bottom: 4px;
+  overflow: hidden;
+}
+
+.notificationHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.notificationTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.markAllBtn {
+  border: none;
+  background: none;
+  font-size: 11px;
+  color: var(--sf-title-bar-bg);
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.markAllBtn:hover {
+  background: rgba(35, 130, 247, 0.08);
+}
+
+.notificationList {
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.notificationEmpty {
+  padding: 24px;
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+}
+
+.notificationItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid #f8f8f8;
+  transition: background 0.1s;
+}
+
+.notificationItem:hover {
+  background: #f9f9f9;
+}
+
+.notificationUnread {
+  background: #f0f7ff;
+}
+
+.notificationUnread:hover {
+  background: #e6f0fa;
+}
+
+.notificationIcon {
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.notificationContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.notificationMsg {
+  font-size: 12px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.notificationTime {
+  font-size: 10px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.notificationDismiss {
+  border: none;
+  background: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0 2px;
+  flex-shrink: 0;
+}
+
+.notificationDismiss:hover {
+  color: #999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .statusBar {
+    padding: 0 8px;
+    font-size: 11px;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .notificationDropdown {
+    width: 280px;
+    right: -40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats {
+    gap: 4px;
+    overflow-x: auto;
+  }
+
+  .stat {
+    font-size: 10px;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .syncBadge {
+    font-size: 10px;
+    padding: 1px 4px;
+  }
+
+  .notificationDropdown {
+    width: 260px;
+    right: -60px;
+  }
+}

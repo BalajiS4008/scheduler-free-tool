@@ -1,0 +1,83 @@
+.ribbon {
+  flex-shrink: 0;
+  background: var(--sf-ribbon-bg);
+  border-bottom: 1px solid var(--sf-ribbon-border);
+  position: relative;
+  z-index: 50;
+}
+
+.ribbonCollapsed .toolStrip {
+  display: none;
+}
+
+.tabHeader {
+  border-bottom: 1px solid var(--sf-ribbon-border);
+}
+
+/* Hide Syncfusion Tab content area — we render content ourselves */
+.tabHeader :global(.e-tab .e-content) {
+  display: none !important;
+}
+
+/* Syncfusion Tab header overrides for ribbon look */
+.tabHeader :global(.e-tab) {
+  background: var(--sf-ribbon-bg);
+  border: none;
+}
+
+.tabHeader :global(.e-tab-header) {
+  background: var(--sf-ribbon-bg);
+  border-bottom: none;
+}
+
+.tabHeader :global(.e-tab-header .e-toolbar-items) {
+  background: var(--sf-ribbon-bg);
+}
+
+.tabHeader :global(.e-tab-header .e-toolbar-item .e-tab-text) {
+  font-family: var(--sf-font-family);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--sf-ribbon-tab-inactive);
+}
+
+.tabHeader :global(.e-tab-header .e-toolbar-item.e-active .e-tab-text) {
+  color: var(--sf-ribbon-tab-active);
+  font-weight: 500;
+}
+
+.tabHeader :global(.e-tab-header .e-toolbar-item:hover .e-tab-text) {
+  color: var(--sf-ribbon-tab-active);
+}
+
+.tabHeader :global(.e-tab-header .e-indicator) {
+  background: var(--sf-ribbon-tab-active);
+}
+
+.toolStrip {
+  min-height: var(--sf-ribbon-toolbar-height);
+  padding: 4px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tabHeader :global(.e-tab-header .e-toolbar-item .e-tab-text) {
+    font-size: 11px;
+  }
+
+  .toolStrip {
+    flex-wrap: wrap;
+    padding: 4px 8px;
+    overflow-x: auto;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .tabHeader :global(.e-tab-header .e-toolbar-item .e-tab-text) {
+    font-size: 10px;
+  }
+}

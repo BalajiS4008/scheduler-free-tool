@@ -1,0 +1,91 @@
+.schedulerWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.schedulerWrapper :global(.e-schedule) {
+  border: none;
+  flex: 1;
+}
+
+.schedulerWrapper :global(.e-schedule .e-toolbar-container) {
+  display: none;
+}
+
+.schedulerWrapper :global(.e-schedule .e-header-cells) {
+  background: var(--sf-editor-surface);
+}
+
+/* Widen resource column for rich employee headers */
+.schedulerWrapper :global(.e-schedule .e-resource-column-wrap),
+.schedulerWrapper :global(.e-schedule .e-resource-column-wrap table) {
+  width: 186px !important;
+  min-width: 186px !important;
+}
+
+.schedulerWrapper :global(.e-schedule .e-resource-cells) {
+  padding: 0 !important;
+  vertical-align: middle;
+  height: 80px;
+}
+
+.schedulerWrapper :global(.e-schedule .e-resource-left-td) {
+  width: 186px !important;
+  min-width: 186px !important;
+}
+
+/* Ensure content rows match resource row height */
+.schedulerWrapper :global(.e-schedule .e-timeline-view .e-content-wrap table tr),
+.schedulerWrapper :global(.e-schedule .e-timeline-month-view .e-content-wrap table tr) {
+  height: 80px;
+}
+
+/* Clean look for timeline header rows */
+.schedulerWrapper :global(.e-schedule .e-date-header-wrap table col),
+.schedulerWrapper :global(.e-schedule .e-content-wrap table col) {
+  min-width: 50px;
+}
+
+/* Block event styling - "Not Available" grey stripe */
+.schedulerWrapper :global(.e-schedule .e-block-appointment) {
+  background: #f3f4f6 !important;
+  border-color: #e5e7eb !important;
+  color: #9ca3af !important;
+}
+
+/* Resource column border */
+.schedulerWrapper :global(.e-schedule .e-resource-column-wrap .e-resource-cells) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* QuickInfo popup polish */
+.schedulerWrapper :global(.e-schedule .e-quick-popup-wrapper) {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.schedulerWrapper :global(.e-schedule .e-quick-popup-wrapper .e-popup-header) {
+  padding: 0;
+}
+
+.schedulerWrapper :global(.e-schedule .e-quick-popup-wrapper .e-popup-content) {
+  padding: 0;
+}
+
+.schedulerWrapper :global(.e-schedule .e-quick-popup-wrapper .e-popup-footer) {
+  padding: 0;
+  border-top: 1px solid #f1f5f9;
+}
+
+.schedulerWrapper :global(.e-schedule .e-quick-popup-wrapper .e-close) {
+  color: white;
+  opacity: 0.8;
+}
+
+.schedulerWrapper :global(.e-schedule .e-quick-popup-wrapper .e-close:hover) {
+  opacity: 1;
+}

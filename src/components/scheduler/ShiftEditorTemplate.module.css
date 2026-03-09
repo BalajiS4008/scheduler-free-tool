@@ -1,0 +1,80 @@
+.editor {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 16px;
+  font-family: var(--sf-font-family);
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+}
+
+.row2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.row3col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.quickTimeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.quickLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.quickBtn {
+  padding: 3px 8px;
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  background: rgba(35, 130, 247, 0.06);
+  border: 1px solid rgba(35, 130, 247, 0.2);
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--sf-title-bar-bg);
+  font-weight: 500;
+  transition: all 0.15s;
+}
+
+.quickBtn:hover {
+  background: rgba(35, 130, 247, 0.12);
+  border-color: var(--sf-title-bar-bg);
+}
+
+@media (max-width: 500px) {
+  .row2col {
+    grid-template-columns: 1fr;
+  }
+  .row3col {
+    grid-template-columns: 1fr;
+  }
+}

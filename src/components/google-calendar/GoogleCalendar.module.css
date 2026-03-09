@@ -1,0 +1,133 @@
+.connectBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 1px solid #dadce0;
+  border-radius: var(--sf-border-radius);
+  background: white;
+  font-size: 13px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+  color: #3c4043;
+  font-weight: 500;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+.connectBtn:hover {
+  background: #f8f9fa;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.connectBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.googleIcon {
+  width: 18px;
+  height: 18px;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}
+
+.disconnectBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--warning-conflict);
+  border-radius: var(--sf-border-radius);
+  background: white;
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+  color: var(--warning-conflict);
+}
+
+.disconnectBtn:hover {
+  background: #fef2f2;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 0;
+}
+
+.panelRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label {
+  font-size: 12px;
+  color: #666;
+  min-width: 90px;
+  font-weight: 500;
+}
+
+.select {
+  padding: 4px 8px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  background: white;
+  min-width: 160px;
+}
+
+.loadingText {
+  font-size: 12px;
+  color: #999;
+  font-style: italic;
+}
+
+.syncIndicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.syncIndicatorConnected {
+  composes: syncIndicator;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--status-success);
+}
+
+.syncIndicatorSyncing {
+  composes: syncIndicator;
+  background: rgba(35, 130, 247, 0.1);
+  color: var(--sf-title-bar-bg);
+}
+
+.syncIndicatorError {
+  composes: syncIndicator;
+  background: #fef2f2;
+  color: var(--warning-conflict);
+}
+
+.syncDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.syncDotAnimated {
+  composes: syncDot;
+  animation: pulse 1.5s infinite;
+}

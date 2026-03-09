@@ -1,0 +1,100 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.select {
+  padding: 4px 8px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  outline: none;
+  background: white;
+  cursor: pointer;
+}
+
+.timeInput {
+  padding: 4px 6px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  outline: none;
+  width: 80px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #333;
+  user-select: none;
+}
+
+.toggleCheckbox {
+  accent-color: var(--sf-title-bar-bg);
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background: var(--sf-ribbon-border);
+  flex-shrink: 0;
+}
+
+.segmentGroup {
+  display: flex;
+  gap: 0;
+}
+
+.segmentBtn {
+  padding: 4px 10px;
+  background: white;
+  border: 1px solid var(--sf-ribbon-border);
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+  color: #666;
+  transition: all var(--sf-transition);
+}
+
+.segmentBtn:first-child {
+  border-radius: var(--sf-border-radius) 0 0 var(--sf-border-radius);
+}
+
+.segmentBtn:last-child {
+  border-radius: 0 var(--sf-border-radius) var(--sf-border-radius) 0;
+}
+
+.segmentBtn:not(:first-child) {
+  margin-left: -1px;
+}
+
+.segmentBtnActive {
+  background: var(--sf-title-bar-bg);
+  color: white;
+  border-color: var(--sf-title-bar-bg);
+  z-index: 1;
+  position: relative;
+}

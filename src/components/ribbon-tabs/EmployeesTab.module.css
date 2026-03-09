@@ -1,0 +1,357 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Toolbar row */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  background: var(--sf-title-bar-bg);
+  color: white;
+  border: none;
+  border-radius: var(--sf-border-radius);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.addBtn:hover {
+  opacity: 0.9;
+}
+
+.searchInput {
+  padding: 5px 10px 5px 30px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 13px;
+  font-family: var(--sf-font-family);
+  outline: none;
+  width: 180px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='M21 21l-4.35-4.35'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 8px center;
+}
+
+.searchInput:focus {
+  border-color: var(--sf-ribbon-tab-active);
+}
+
+.sortSelect {
+  padding: 5px 8px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  outline: none;
+  background: white;
+  cursor: pointer;
+}
+
+.filterSelect {
+  composes: sortSelect;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background: var(--sf-ribbon-border);
+  flex-shrink: 0;
+}
+
+.count {
+  font-size: 12px;
+  color: #999;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+/* Panel overlay below ribbon */
+.panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border-bottom: 1px solid var(--sf-ribbon-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-height: 400px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+/* Employee card */
+.card {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 12px;
+  transition: background var(--sf-transition);
+  cursor: grab;
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.card:hover {
+  background: #fafafa;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.cardInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardName {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.roleBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  color: white;
+  font-weight: 500;
+}
+
+.cardStats {
+  font-size: 12px;
+  color: #999;
+  white-space: nowrap;
+}
+
+.cardActions {
+  display: flex;
+  gap: 4px;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--sf-border-radius);
+  color: #999;
+  display: flex;
+  align-items: center;
+  transition: color var(--sf-transition), background var(--sf-transition);
+}
+
+.iconBtn:hover {
+  color: #333;
+  background: #f0f0f0;
+}
+
+.iconBtnDanger:hover {
+  color: var(--warning-conflict);
+  background: #fef2f2;
+}
+
+/* Inline form */
+.form {
+  padding: 12px 16px;
+  background: #f9fafb;
+  border-bottom: 1px solid var(--sf-ribbon-border);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.formGroupFull {
+  composes: formGroup;
+  grid-column: 1 / -1;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input {
+  padding: 6px 10px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 13px;
+  font-family: var(--sf-font-family);
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--sf-ribbon-tab-active);
+}
+
+.formActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.saveBtn {
+  padding: 6px 20px;
+  background: var(--sf-title-bar-bg);
+  color: white;
+  border: none;
+  border-radius: var(--sf-border-radius);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+}
+
+.saveBtn:hover {
+  opacity: 0.9;
+}
+
+.saveBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cancelBtn {
+  padding: 6px 16px;
+  background: white;
+  color: #333;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 13px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background: #f5f5f5;
+}
+
+/* Role multi-select chips */
+.chipGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+  background: white;
+  color: #333;
+  transition: all var(--sf-transition);
+}
+
+.chipSelected {
+  border-color: transparent;
+  color: white;
+}
+
+/* Avatar image */
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Image upload */
+.imageUploadRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.imagePreview {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.previewImg {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.imageSize {
+  font-size: 10px;
+  color: #888;
+}
+
+.removeImgBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999;
+  line-height: 1;
+  padding: 0 2px;
+}
+
+.removeImgBtn:hover {
+  color: var(--warning-conflict);
+}
+
+.fileInput {
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  color: #555;
+}

@@ -1,0 +1,198 @@
+.settingsTab {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  height: 100%;
+  padding: 6px 0;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 16px;
+}
+
+.groupLabel {
+  font-size: 10px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.groupContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.separator {
+  width: 1px;
+  height: 56px;
+  background: var(--sf-ribbon-border);
+  align-self: center;
+  flex-shrink: 0;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+}
+
+.fieldLabel {
+  font-size: 11px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.select {
+  padding: 3px 6px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 12px;
+  font-family: var(--sf-font-family);
+  background: white;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.checkbox input[type="checkbox"] {
+  accent-color: var(--sf-title-bar-bg);
+}
+
+.templateSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.templateList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.templateChip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.templateChipName {
+  font-weight: 500;
+  color: #333;
+}
+
+.templateChipTime {
+  color: #888;
+  font-size: 10px;
+}
+
+.templateChipBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  color: #999;
+  padding: 0 2px;
+  line-height: 1;
+}
+
+.templateChipBtn:hover {
+  color: #333;
+}
+
+.templateForm {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tplInput {
+  padding: 3px 6px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  width: 80px;
+}
+
+.tplTimeRow {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+  color: #555;
+}
+
+.tplTimeInput {
+  width: 32px;
+  padding: 3px 2px;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  text-align: center;
+}
+
+.tplFormActions {
+  display: flex;
+  gap: 4px;
+}
+
+.tplSaveBtn {
+  padding: 3px 8px;
+  background: var(--sf-title-bar-bg);
+  color: white;
+  border: none;
+  border-radius: var(--sf-border-radius);
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+}
+
+.tplCancelBtn {
+  padding: 3px 8px;
+  background: none;
+  border: 1px solid var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+  color: #666;
+}
+
+.tplAddBtn {
+  padding: 3px 8px;
+  background: none;
+  border: 1px dashed var(--sf-ribbon-border);
+  border-radius: var(--sf-border-radius);
+  font-size: 11px;
+  font-family: var(--sf-font-family);
+  cursor: pointer;
+  color: #666;
+}
+
+.tplAddBtn:hover {
+  background: #f5f5f5;
+  border-color: #999;
+}

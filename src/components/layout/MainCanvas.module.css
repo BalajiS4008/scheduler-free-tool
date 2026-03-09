@@ -1,0 +1,20 @@
+.canvas {
+  flex: 1;
+  background: var(--sf-canvas-bg);
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  padding: 0;
+}
+
+.surface {
+  flex: 1;
+  background: var(--sf-editor-surface);
+  box-shadow: var(--sf-editor-shadow);
+  margin: 8px;
+  border-radius: 2px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}

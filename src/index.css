@@ -1,0 +1,157 @@
+/* Syncfusion Material 3 Theme Imports */
+@import '@syncfusion/ej2-base/styles/material3.css';
+@import '@syncfusion/ej2-buttons/styles/material3.css';
+@import '@syncfusion/ej2-calendars/styles/material3.css';
+@import '@syncfusion/ej2-dropdowns/styles/material3.css';
+@import '@syncfusion/ej2-inputs/styles/material3.css';
+@import '@syncfusion/ej2-navigations/styles/material3.css';
+@import '@syncfusion/ej2-popups/styles/material3.css';
+@import '@syncfusion/ej2-react-schedule/styles/material3.css';
+@import '@syncfusion/ej2-notifications/styles/material3.css';
+
+/* Design Tokens - Matching Syncfusion DOCX Editor */
+:root {
+  /* Primary Colors */
+  --sf-title-bar-bg: #2382F7;
+  --sf-title-bar-text: #FFFFFF;
+  --sf-title-bar-height: 40px;
+
+  /* Ribbon */
+  --sf-ribbon-bg: #FFFFFF;
+  --sf-ribbon-border: #E0E0E0;
+  --sf-ribbon-tab-active: #2382F7;
+  --sf-ribbon-tab-inactive: #333333;
+  --sf-ribbon-tab-hover-bg: #F5F5F5;
+  --sf-ribbon-tab-height: 36px;
+  --sf-ribbon-toolbar-height: 44px;
+
+  /* Canvas Area */
+  --sf-canvas-bg: #F0F0F0;
+  --sf-editor-surface: #FFFFFF;
+  --sf-editor-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+
+  /* Status Bar */
+  --sf-statusbar-bg: #FFFFFF;
+  --sf-statusbar-border: #E0E0E0;
+  --sf-statusbar-text: #666666;
+  --sf-statusbar-height: 32px;
+
+  /* Promo Banner */
+  --sf-promo-bg: #FFFFFF;
+  --sf-promo-border: #E5E7EB;
+  --sf-promo-height: 50px;
+  --sf-promo-cta-bg: #2382F7;
+  --sf-promo-cta-text: #FFFFFF;
+  --sf-promo-link: #2382F7;
+
+  /* General */
+  --sf-font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --sf-border-radius: 4px;
+  --sf-transition: 150ms ease;
+
+  /* Scheduler-Specific Colors */
+  --shift-manager: #3B82F6;
+  --shift-server: #10B981;
+  --shift-chef: #EF4444;
+  --shift-bartender: #8B5CF6;
+  --shift-host: #F59E0B;
+  --shift-line-cook: #EC4899;
+  --shift-google-event: #E5E7EB;
+
+  /* Conflict/Warning Colors */
+  --warning-conflict: #EF4444;
+  --warning-overtime: #F59E0B;
+  --warning-understaffing: #3B82F6;
+  --status-success: #10B981;
+}
+
+/* Global Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--sf-font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #333333;
+}
+
+/* Syncfusion Scheduler Overrides to match DOCX Editor theme */
+.e-schedule .e-toolbar .e-tbar-btn:hover {
+  background: var(--sf-ribbon-tab-hover-bg);
+}
+
+.e-schedule .e-header-cells {
+  background: var(--sf-editor-surface);
+}
+
+/* Print Styles */
+@media print {
+  /* Hide non-essential UI for print */
+  .titleBar,
+  .ribbon,
+  .statusBar,
+  .promoBanner,
+  .toastContainer,
+  .onboardingOverlay,
+  .onboardingTooltip {
+    display: none !important;
+  }
+
+  /* Make canvas fill the page */
+  body, html, #root {
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .editorPage {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .mainCanvas {
+    padding: 0 !important;
+    background: white !important;
+    overflow: visible !important;
+    height: auto !important;
+    flex: none !important;
+  }
+
+  /* Syncfusion scheduler print optimizations */
+  .e-schedule {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .e-schedule .e-content-wrap {
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .e-schedule .e-appointment {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Ensure colors print correctly */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Add schedule name as header */
+  @page {
+    margin: 1cm;
+  }
+}
